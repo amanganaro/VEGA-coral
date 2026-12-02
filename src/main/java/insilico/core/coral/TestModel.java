@@ -1,10 +1,12 @@
 package insilico.core.coral;
 
 import insilico.core.coral.models.bloodbrain.CoralBloodBrainBarrier;
+import insilico.core.coral.models.fullerene.CoralToxicityFullerene;
 import insilico.core.coral.models.lc50.CoralLC50RainbowTrout;
 import insilico.core.coral.models.noael.CoralNoaelRepeatedRat;
 import insilico.core.coral.models.noec.avianrepro.CoralNoecAvianRepro;
 import insilico.core.coral.models.noec.harlequin.CoralNoecHarlequin;
+import insilico.core.coral.models.polypartition.CoralPolyWaterPartition;
 import insilico.core.coral.models.retentiontime.CoralRetentionPesticides;
 
 import java.io.BufferedReader;
@@ -16,9 +18,9 @@ public class TestModel {
 
         ////////////////////
 
-        String sourcefile = "C:\\Users\\alber\\Desktop\\trout.txt";
+        String sourcefile = "C:\\Users\\alber\\Desktop\\full.txt";
 
-        TestCoralModel(sourcefile, new CoralLC50RainbowTrout());
+        TestCoralModel(sourcefile, new CoralToxicityFullerene());
         if (1==1) return;
 
         ////////////////////
